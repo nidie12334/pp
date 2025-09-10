@@ -1,0 +1,10 @@
+folder_path=r'\\192.168.12.120\dataset\Project_WindPowerInspection\models\Model_3\datasets\txt_data\model3\val\images'
+# folder_path=r"\\192.168.12.120\dataset\Project_WindPowerInspection\models\Model_3\test"
+output_folder = r'\\192.168.12.120\dataset\Project_WindPowerInspection\Model_3\datasets\txt_data\model3\val\predict_results'
+model = r"\\192.168.12.120\dataset\Project_WindPowerInspection\models\Model_3\model\20250829_fengdian_model3\weights\best.pt"  # 预训练的 YOLOv11n 模型
+save_path = r"E:\code\deeplearning\WindPowerProject\press_plate"
+imgsz=640
+conf=0.2
+iou=0.7
+device=0
+y_tolerance=50

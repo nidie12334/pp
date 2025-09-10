@@ -1,0 +1,23 @@
+# Python 缓存文件和虚拟环境
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+env/
+.env
+
+# IDE 和操作系统的配置文件
+.idea/
+.vscode/
+.DS_Store
+
+# 模型文件 (非常重要, 通常体积很大)
+*.pt
+*.pth
+*.weights
+
+# 输出和日志文件
+output/
+runs/
+results.txt
